@@ -199,7 +199,7 @@ footer ul{list-style:none;margin:0;padding:0;display:flex;gap:22px;flex-wrap:wra
 <div class="full"><label for="m">Message</label><textarea id="m"></textarea></div>
 <div class="full"><button class="btn fill" type="submit">Send Enquiry</button></div>
 </form>
-<div class="ok" id="ok" role="status"><b>One last step.</b> Your enquiry is ready. Press the button to open it in your email app, then hit send so it reaches us at abovetheclouds@gmail.com.<br><a class="btn fill" id="mailA" href="#" target="_blank" rel="noopener" style="margin-top:16px">Open Email to Send</a><div class="calnote" style="margin-top:14px">Button not working? Copy the text below and email it to abovetheclouds@gmail.com.</div><textarea id="mailT" readonly style="margin-top:8px"></textarea></div>
+<div class="ok" id="ok" role="status"><b>One last step.</b> Your enquiry is ready. Press the button to open it in your email app, then hit send so it reaches us at abovethecloudsdm@gmail.com.<br><a class="btn fill" id="mailA" href="#" target="_blank" rel="noopener" style="margin-top:16px">Open Email to Send</a><div class="calnote" style="margin-top:14px">Button not working? Copy the text below and email it to abovethecloudsdm@gmail.com.</div><textarea id="mailT" readonly style="margin-top:8px"></textarea></div>
 <div class="soc"><a class="btn" href="https://www.instagram.com/abovethecloudsdm" target="_blank" rel="noopener">Instagram</a><a class="btn" href="#">TikTok</a></div>
 </div></section>
 
@@ -233,8 +233,8 @@ document.getElementById("f").addEventListener("submit",function(e){e.preventDefa
 var v=function(i){return document.getElementById(i).value.trim()};
 var body="New enquiry from the Above The Clouds website\n\nName: "+v("n")+"\nEmail: "+v("e")+"\nPhone: "+(v("p")||"Not given")+"\nProject type: "+v("t")+"\nPreferred date: "+(v("d")||"Not chosen")+"\nPackage: "+v("k")+"\n\nMessage:\n"+(v("m")||"(none)");
 var sub="Enquiry from "+v("n")+" - "+v("k");
-document.getElementById("mailA").href="mailto:abovetheclouds@gmail.com?subject="+encodeURIComponent(sub)+"&body="+encodeURIComponent(body);
-document.getElementById("mailT").value="To: abovetheclouds@gmail.com\nSubject: "+sub+"\n\n"+body;
+document.getElementById("mailA").href="mailto:abovethecloudsdm@gmail.com?subject="+encodeURIComponent(sub)+"&body="+encodeURIComponent(body);
+document.getElementById("mailT").value="To: abovethecloudsdm@gmail.com\nSubject: "+sub+"\n\n"+body;
 this.style.display="none";document.getElementById("ok").style.display="block"});
 document.getElementById("y").textContent=new Date().getFullYear();
 (function(){var g=document.getElementById("calG"),t=document.getElementById("calT"),P=document.getElementById("calP"),N=document.getElementById("calN"),S=document.getElementById("calS"),SL=document.getElementById("calSl"),inp=document.getElementById("d");
