@@ -116,12 +116,15 @@ footer ul{list-style:none;margin:0;padding:0;display:flex;gap:22px;flex-wrap:wra
 .calwrap{display:grid;grid-template-columns:1.6fr 1fr;gap:28px}.calR{border-left:1px solid var(--ln);padding-left:24px}@media(max-width:700px){.calwrap{grid-template-columns:1fr}.calR{border-left:0;border-top:1px solid var(--ln);padding:20px 0 0}}.clk{display:flex;align-items:center;gap:10px;color:var(--sky);font-size:12px;letter-spacing:.2em;text-transform:uppercase;margin-bottom:14px}.slots{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;align-content:start}.slots button{background:none;border:1px solid var(--ln);color:var(--tx);padding:10px 0;font:inherit;font-size:14px;cursor:pointer}.slots button:hover{border-color:var(--sky)}.slots button.sel{background:var(--sky);border-color:var(--sky);color:#05070b;font-weight:500}
 .wx{border-bottom:1px solid var(--ln);padding-bottom:18px;margin-bottom:18px}.wxn{display:flex;align-items:center;gap:14px;color:var(--sky)}.wxn b{font:500 30px "Cormorant Garamond",Georgia,serif;color:var(--tx)}.wxd{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}.wxc{border:1px solid var(--ln);padding:8px 4px;text-align:center;font-size:11px;color:var(--si);display:flex;flex-direction:column;align-items:center;gap:4px}.wxc svg{color:var(--sky)}
 .pay{display:flex;gap:12px;flex-wrap:wrap}.pb{position:relative;margin:0;cursor:pointer}.pb input{position:absolute;opacity:0;width:1px;height:1px}.pb span{display:inline-block;padding:14px 30px;border:1px solid var(--si);font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--tx);transition:.3s}.pb:hover span{border-color:var(--sky)}.pb input:checked+span{background:var(--sky);border-color:var(--sky);color:#05070b;font-weight:500}.pb input:focus-visible+span{outline:2px solid var(--sky);outline-offset:2px}
+@media(max-width:820px){body{padding-right:84px}.wrap{padding:0 18px}nav{backdrop-filter:none;right:84px}.navbook{display:none}.logo{font-size:15px}
+nav ul{display:flex;flex-direction:column;justify-content:center;gap:0;position:fixed;top:0;right:0;bottom:0;width:84px;margin:0;padding:calc(20px + env(safe-area-inset-top,0px)) 0 20px;background:var(--bg2);border-left:1px solid var(--ln);z-index:30;font-size:10px;letter-spacing:.12em;overflow-y:auto}
+nav ul li{border-bottom:1px solid var(--ln)}nav ul li:last-child{border-bottom:0}nav ul a{display:block;padding:18px 4px;text-align:center}.mb{display:block}.mb a{color:var(--sky)}}
 </style>
 </head>
 <body>
 <nav><div class="wrap"><a href="#top" class="logo">Above The Clouds</a>
-<ul><li><a href="#services">Services</a></li><li><a href="#packages">Packages</a></li><li><a href="#portfolio">Portfolio</a></li><li><a href="#about">About</a></li><li><a href="#faq">FAQ</a></li></ul>
-<a href="#book" class="btn" style="padding:10px 20px">Book Now</a></div></nav>
+<ul><li><a href="#services">Services</a></li><li><a href="#packages">Packages</a></li><li><a href="#portfolio">Portfolio</a></li><li><a href="#about">About</a></li><li><a href="#faq">FAQ</a></li><li class="mb"><a href="#book">Book Now</a></li></ul>
+<a href="#book" class="btn navbook" style="padding:10px 20px">Book Now</a></div></nav>
 
 <header class="hero" id="top"><div class="wrap">
 <div class="eyebrow">Aerial Photography &amp; Cinematic Drone Videography</div>
@@ -174,12 +177,13 @@ footer ul{list-style:none;margin:0;padding:0;display:flex;gap:22px;flex-wrap:wra
 </div></section>
 
 <section id="about"><div class="wrap about">
-<div><div class="eyebrow rev">About Us</div><h2 class="rev">A new perspective. A new experience.</h2>
-<p class="rev">Above The Clouds is a passionate aerial photography and videography brand focused on capturing locations, properties and businesses from unique perspectives. We believe the view from above reveals what the ground hides: scale, character and beauty.</p>
-<p class="rev">Every project is approached with creativity, close attention to detail and a professional, friendly service from first enquiry to final delivery.</p></div>
-<div class="vals rev"><div><h3>Creativity</h3><p>Considered angles and cinematic movement that make your subject stand out.</p></div>
-<div><h3>Attention to detail</h3><p>Careful planning, precise flying and meticulous editing.</p></div>
-<div><h3>Professional service</h3><p>Clear communication, reliable delivery and a smooth booking process.</p></div></div>
+<div><div class="eyebrow rev">About Us</div><h2 class="rev">Who we are</h2>
+<p class="rev">We are a business that formed recently, with two teenagers and an idea. We spent two days researching jobs and eventually stumbled upon this. We needed an excuse to use the drone, as it was collecting dust, and we just knew this business idea was right.</p>
+<p class="rev">We decided to go out and fly and try to gain experience. The videos you see are very recent and took time to get. Thank you for reading this part of our story. It’s not quite over yet.</p>
+<p class="rev" style="color:var(--si);font:500 26px/1.3 'Cormorant Garamond',Georgia,serif;margin-top:28px">Your pleasure,<br>Jude and Frankie</p></div>
+<div class="vals rev"><div><h3>Equipment we use</h3><p>We use a DJI Mini SE 2, a drone with a great camera and easy controls, ideal for efficient videos and worth the price.</p></div>
+<div><h3>Our approach to safety</h3><p>We are a very safe business and think of our customers before ourselves. We have a good reputation and are well trusted. Our top priority is getting your videos to you as quickly as we can.</p></div>
+<div><h3>Why customers should choose us</h3><p>We are a well-priced business that makes sure you are the priority. We have a great reputation and are a very reliable business.</p></div></div>
 </div></section>
 
 <section id="book"><div class="wrap" style="max-width:820px">
